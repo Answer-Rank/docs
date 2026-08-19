@@ -2,6 +2,8 @@
 
 A small HTTP API is available for connected tools, including the [WordPress plugin](wordpress-plugin.md).
 
+**Full reference: [github.com/Answer-Rank/api](https://github.com/Answer-Rank/api)**, covering every endpoint, response shapes, error semantics, and credit rules. This page is the short version.
+
 ## Connection
 
 | | |

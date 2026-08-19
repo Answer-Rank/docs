@@ -64,6 +64,7 @@ Vendor-neutral guidance on getting recommended by AI answer engines. No account 
 |---|---|
 | [docs](https://github.com/Answer-Rank/docs) | This documentation and handbook |
 | [answerrank-auto-aeo](https://github.com/Answer-Rank/answerrank-auto-aeo) | Source of the free WordPress plugin, GPLv2 |
+| [api](https://github.com/Answer-Rank/api) | HTTP API reference for integrations |
 
 The AnswerRank web application is not open source. Everything published here is documentation plus the WordPress plugin, which ships under GPLv2 as WordPress plugins do.
 
