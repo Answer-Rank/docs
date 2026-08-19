@@ -9,9 +9,9 @@ A free WordPress plugin that writes research driven articles optimised for AI an
 
 ## What it does
 
-The plugin takes a topic and produces a complete article through a staged editorial process: research with sourced statistics, a competitive read of what already ranks, an honest experience and authority plan, an outline, the draft, a dedicated editing pass that removes AI writing patterns, and a final SEO and AEO proofread.
+The plugin takes a topic and produces a complete article the way an editorial team would: research before planning, planning before drafting, and editing after both. In practice that means the subject is researched with real sources, the outline is built to answer rather than pad, the draft follows the house style you saved, and two editorial passes follow, one for readability and one for SEO and AEO.
 
-Between stages it measures the draft in code and feeds the measurements forward, so writing rules are verified rather than hoped for. Sentence length, banned phrases, repeated openers, keyword density, link counts, and heading structure are all checked.
+House standards are applied to everything it produces: short readable sentences, no repetition or filler, no unsupported superlatives, keywords at a natural density, and claims tied to real sources rather than invented ones.
 
 ## Output
 
@@ -31,11 +31,11 @@ It also cooperates with Polylang and WPML for language assignment, and purges WP
 
 You bring your own OpenRouter key for writing and an optional fal.ai key for images. You pay those providers directly for what you use. There is no plugin subscription and no per article fee.
 
-## Connecting AnswerRank
+## Expand your AEO with AnswerRank
 
-Optional. The plugin is fully functional without it.
+The plugin writes. AnswerRank decides what is worth writing.
 
-Connect an account and the buyer questions where AI assistants are not recommending you flow into the plugin's topic queue, so the articles you publish aim at your measured gaps rather than guesses.
+Connect your account and the buyer questions where AI assistants are not yet recommending you flow into the plugin's topic queue, so every article aims at a measured gap rather than a guess. The plugin writes without an account too.
 
 Settings to enter in WordPress:
 
